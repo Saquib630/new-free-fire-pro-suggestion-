@@ -1,0 +1,6 @@
+{
+  "name": "FF Coach AI",
+  "description": "Optimize your Free Fire sensitivity and fire button size based on your device hardware specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
